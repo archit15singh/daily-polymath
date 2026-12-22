@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Polymath"
+  short_description: "Explore one powerful idea through daily discussion"
+  default_prompt: "Use $daily-polymath for today’s multidisciplinary lesson."

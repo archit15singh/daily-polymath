@@ -1,0 +1,5 @@
+/Journal.md
+/private/
+.obsidian/
+.DS_Store
+.env*
