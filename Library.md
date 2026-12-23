@@ -10,5 +10,5 @@ Checked items have been introduced. [Read the daily lessons](Lessons.md). The Ex
 
 ## Beyond the seeds
 - [x] Smarthistory · art and geometry · easy · [Masaccio, Holy Trinity](https://smarthistory.org/masaccio-holy-trinity/) — see how a painter chooses where you stand.
-- [ ] Stanford Encyclopedia of Philosophy · ethics · advanced excerpt · [Moral Luck](https://plato.stanford.edu/entries/moral-luck/) — separate responsibility from outcomes.
+- [x] Stanford Encyclopedia of Philosophy · ethics · advanced excerpt · [Moral Luck](https://plato.stanford.edu/entries/moral-luck/) — separate responsibility from outcomes.
 - [ ] Our World in Data · history and public health · easy · [Child and Infant Mortality](https://ourworldindata.org/child-mortality) — distinguish absolute numbers from individual risk.

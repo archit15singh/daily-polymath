@@ -15,3 +15,17 @@ The painter has made a choice about the position of someone who never appears in
 **Try it.** Imagine the painter moved that vanishing point well above your eyes and redrew the chapel around it. What would change about the illusion from where you stand?
 
 [See the fresco and its perspective lines at Smarthistory](https://smarthistory.org/masaccio-holy-trinity/)
+
+## Day 2 · The empty pavement
+
+23 December 2026 · Ethics
+
+Two neighbours leave identical flowerpots balanced on the edges of their balconies despite the same wind warning. A gust knocks both pots down. One shatters on empty pavement. The other breaks a passerby’s wrist.
+
+You might feel that the second neighbour owes the injured person help and compensation. Set that obligation aside for a moment.
+
+Philosophers call this the puzzle of **moral luck**. We often say people should be judged only for what they control. Yet a stranger’s timing can change how harshly we judge them.
+
+[Stanford Encyclopedia of Philosophy · Moral Luck](https://plato.stanford.edu/entries/moral-luck/)
+
+**Does the second neighbour deserve more blame for leaving the pot out, given that the only difference was who happened to walk past?**
