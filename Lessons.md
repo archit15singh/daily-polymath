@@ -29,3 +29,17 @@ Philosophers call this the puzzle of **moral luck**. We often say people should 
 [Stanford Encyclopedia of Philosophy · Moral Luck](https://plato.stanford.edu/entries/moral-luck/)
 
 **Does the second neighbour deserve more blame for leaving the pot out, given that the only difference was who happened to walk past?**
+
+## Day 3 · The 99.9% accurate guard
+
+24 December 2026 · Probability and decision-making
+
+Imagine a museum alarm goes off 1,000 times. In 999 cases, a moth crossed the sensor. Once, someone stole a painting.
+
+A guard who always guesses “moth” scores 99.9% accuracy and misses every theft.
+
+The trick is to separate **what you believe** from **what you do**. You can be almost certain it’s a moth and still have an excellent reason to check. The decision depends on the cost of checking and how much harm a check could prevent.
+
+[Scott Alexander · Heuristics That Almost Always Work](https://www.astralcodexten.com/p/heuristics-that-almost-always-work)
+
+**Where in your life would you bet on the moth but still get up to check?**
