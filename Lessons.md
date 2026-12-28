@@ -43,3 +43,17 @@ The trick is to separate **what you believe** from **what you do**. You can be a
 [Scott Alexander · Heuristics That Almost Always Work](https://www.astralcodexten.com/p/heuristics-that-almost-always-work)
 
 **Where in your life would you bet on the moth but still get up to check?**
+
+## Day 4 · More babies, smaller families
+
+28 December 2026 · Demography
+
+Picture a packed Delhi Metro carriage. Hannah Ritchie reports that Delhi’s total fertility rate fell from about 4.5 children per woman in 1961 to 1.2, even as the population grew.
+
+One way to understand how that can happen is **population momentum**. A large generation can have smaller families and still produce more births than the generation before it.
+
+Try the arithmetic in an imaginary town. One generation of 100 women averages three children each. The next has 200 women who average two each. Births rise from 300 to 400.
+
+[Hannah Ritchie · By the Numbers](https://hannahritchie.substack.com/p/delhi-us-fertility)
+
+**If you were planning classrooms for Delhi five years from now, which local figure would you want first, and why?**
