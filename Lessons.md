@@ -57,3 +57,17 @@ Try the arithmetic in an imaginary town. One generation of 100 women averages th
 [Hannah Ritchie · By the Numbers](https://hannahritchie.substack.com/p/delhi-us-fertility)
 
 **If you were planning classrooms for Delhi five years from now, which local figure would you want first, and why?**
+
+## Day 5 · A king gets his wish
+
+29 December 2026 · Poetry and power
+
+In [Shelley’s *Ozymandias*](https://www.poetryfoundation.org/poems/46565/ozymandias), a king leaves a message for future rulers.
+
+> Look on my works, ye Mighty, and despair!
+
+Imagine reading that line at the gates of a magnificent city. Now read it where Shelley puts you, beside a shattered statue surrounded by empty desert.
+
+The delicious irony is that the command still works. A rival might once have despaired of ever matching the king’s achievements. Standing in the sand, that same rival might despair of anything lasting.
+
+**If you could take just one word from the inscription to weaken that double meaning, which would you remove and why?**
