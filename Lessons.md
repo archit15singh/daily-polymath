@@ -71,3 +71,15 @@ Imagine reading that line at the gates of a magnificent city. Now read it where 
 The delicious irony is that the command still works. A rival might once have despaired of ever matching the king’s achievements. Standing in the sand, that same rival might despair of anything lasting.
 
 **If you could take just one word from the inscription to weaken that double meaning, which would you remove and why?**
+
+## Day 6 · The fastest person in the bakery
+
+30 December 2026 · Economics
+
+You and a friend run a bakery. In an hour, you can bake 12 loaves or pack 12 orders. Your friend can bake 4 loaves or pack 8 orders.
+
+You’re faster at both jobs. Yet every order you pack costs the bakery one loaf of bread you could have baked. When your friend packs an order, the bakery gives up only half a loaf.
+
+That’s [comparative advantage](https://www.econlib.org/library/Topics/Details/comparativeadvantage.html). Your friend has it in packing because they give up less to do it.
+
+**You each have one hour before pickup. How would you split the work to pack 10 orders and bake as many loaves as possible?**

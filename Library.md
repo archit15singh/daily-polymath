@@ -16,7 +16,7 @@ Checked items have been introduced. [Read the daily lessons](Lessons.md). The Ex
 ## Added 28 December 2026
 - [ ] Natural History Museum · biology · easy · [Convergent evolution](https://www.nhm.ac.uk/discover/convergent-evolution.html) — spot independent solutions to similar pressures.
 - [x] Percy Bysshe Shelley · poetry · easy · [Ozymandias](https://www.poetryfoundation.org/poems/46565/ozymandias) — hear how a boast becomes ironic.
-- [ ] Econlib · economics · medium · [Comparative advantage](https://www.econlib.org/library/Topics/Details/comparativeadvantage.html) — decide what to delegate using opportunity cost.
+- [x] Econlib · economics · medium · [Comparative advantage](https://www.econlib.org/library/Topics/Details/comparativeadvantage.html) — decide what to delegate using opportunity cost.
 - [ ] Works in Progress · urban policy · medium · [The housing theory of everything](https://worksinprogress.co/issue/the-housing-theory-of-everything/) — test a sweeping explanation against competing causes.
 - [ ] By the Numbers · environment · easy · [Food miles](https://hannahritchie.substack.com/p/food-miles) — compare transport emissions with production.
 - [ ] Experimental History · science · medium · [The dance of the naked emperors](https://www.experimental-history.com/p/the-dance-of-the-naked-emperors) — weigh objections to reforming peer review.
