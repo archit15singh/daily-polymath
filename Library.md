@@ -5,7 +5,7 @@ Checked items have been introduced. [Read the daily lessons](Lessons.md). The Ex
 - [x] Experimental History · psychology · easy · [Do conversations end when people want them to?](https://www.experimental-history.com/p/do-conversations-end-when-people) — uncover hidden preferences.
 - [x] By the Numbers · demography · easy · [Delhi now has a lower fertility rate than the United States](https://hannahritchie.substack.com/p/delhi-us-fertility) — distinguish a population from a rate.
 - [x] Astral Codex Ten · probability · easy · [Heuristics That Almost Always Work](https://www.astralcodexten.com/p/heuristics-that-almost-always-work) — weigh the cost of rare mistakes.
-- [ ] Works in Progress · chemistry and institutions · medium · [How we fixed the ozone layer](https://worksinprogress.co/issue/how-we-fixed-the-ozone-layer/) — trace how evidence becomes collective action.
+- [x] Works in Progress · chemistry and institutions · medium · [How we fixed the ozone layer](https://worksinprogress.co/issue/how-we-fixed-the-ozone-layer/) — trace how evidence becomes collective action.
 - [ ] One Useful Thing · technology · easy · [On Jagged AGI](https://www.oneusefulthing.org/p/on-jagged-agi-o3-gemini-25-and-everything) — test where competence transfers. Treat model examples as historical.
 
 ## Beyond the seeds

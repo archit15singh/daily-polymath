@@ -83,3 +83,17 @@ You’re faster at both jobs. Yet every order you pack costs the bakery one loaf
 That’s [comparative advantage](https://www.econlib.org/library/Topics/Details/comparativeadvantage.html). Your friend has it in packing because they give up less to do it.
 
 **You each have one hour before pickup. How would you split the work to pack 10 orders and bake as many loaves as possible?**
+
+## Day 7 · The refrigerator’s best feature
+
+31 December 2026 · Atmospheric chemistry
+
+Early refrigerator designers prized a property of chlorofluorocarbons (CFCs). They barely reacted with anything.
+
+That stability gave escaped CFCs time to drift into the stratosphere. There, intense ultraviolet light broke them apart, releasing chlorine that destroyed ozone.
+
+Scientists found a striking clue. Almost all the CFCs people had ever produced were still in the atmosphere. Imagine a bathtub filling up while the drain lets out only a trickle.
+
+[Hannah Ritchie · How we fixed the ozone layer](https://worksinprogress.co/issue/how-we-fixed-the-ozone-layer/)
+
+**Suppose factories halved CFC emissions overnight and the amount in the atmosphere kept rising. What would you need to know before calling the policy a failure?**
