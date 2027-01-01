@@ -97,3 +97,17 @@ Scientists found a striking clue. Almost all the CFCs people had ever produced w
 [Hannah Ritchie · How we fixed the ozone layer](https://worksinprogress.co/issue/how-we-fixed-the-ozone-layer/)
 
 **Suppose factories halved CFC emissions overnight and the amount in the atmosphere kept rising. What would you need to know before calling the policy a failure?**
+
+## Day 8 · A housing shortage in a city that stopped growing
+
+1 January 2027 · Demography and urban economics
+
+Imagine a city of 120,000 people living in 40,000 homes. A decade later, the population is unchanged. Builders have added 5,000 homes and crews have demolished 2,000.
+
+Yet 48,000 households now want a place of their own. The city is 5,000 homes short.
+
+Two earlier ideas meet here. As in Delhi’s population puzzle, the average group size matters. And like yesterday’s bathtub, the housing stock changes with both inflows and outflows.
+
+[The housing theory of everything](https://worksinprogress.co/issue/the-housing-theory-of-everything/) argues that housing shortages can delay people starting families.
+
+**If expensive housing keeps young adults living with their parents, how would you estimate the demand hidden from a household count?**
