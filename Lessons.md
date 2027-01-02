@@ -111,3 +111,17 @@ Two earlier ideas meet here. As in Delhi’s population puzzle, the average grou
 [The housing theory of everything](https://worksinprogress.co/issue/the-housing-theory-of-everything/) argues that housing shortages can delay people starting families.
 
 **If expensive housing keeps young adults living with their parents, how would you estimate the demand hidden from a household count?**
+
+## Day 9 · The falcon’s surprising cousin
+
+2 January 2027 · Evolutionary biology
+
+Put a peregrine falcon, a hawk and a parrot side by side. The falcon and hawk look like family. Both have hooked beaks and sharp talons for catching prey.
+
+DNA reveals that the falcon is more closely related to the parrot.
+
+That’s the trap of judging ancestry by appearance. When two lineages face similar challenges, natural selection can independently favour similar features. Biologists call this [convergent evolution](https://www.nhm.ac.uk/discover/convergent-evolution.html).
+
+Imagine two ancient cities built nearly identical bridges over equally wide rivers.
+
+**What detail would convince you that one city borrowed the design from the other, even if the river explains the shape?**
